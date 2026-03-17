@@ -113,7 +113,7 @@ a:hover {
 }
 
 .header-logo {
-    height: 70px;
+    height: 120px;
     width: auto;
     display: block;
     transition: var(--transition-fast);
