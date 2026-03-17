@@ -112,11 +112,15 @@ a:hover {
     flex-shrink: 0;
 }
 
-.channel-name {
-    font-size: var(--font-size-lg);
-    font-weight: 700;
-    color: var(--color-primary);
-    letter-spacing: -0.5px;
+.header-logo {
+    height: 70px;
+    width: auto;
+    display: block;
+    transition: var(--transition-fast);
+}
+
+.header-logo:hover {
+    transform: scale(1.05);
 }
 
 .nav {
@@ -672,6 +676,13 @@ a:hover {
     margin-bottom: var(--space-xl);
     padding-bottom: var(--space-xl);
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-logo {
+    height: 80px;
+    width: auto;
+    margin-bottom: var(--space-md);
+    display: block;
 }
 
 .footer-section h3,
